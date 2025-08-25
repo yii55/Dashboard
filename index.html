@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Cabecera: Bienvenida y barra de búsqueda -->
+    <div class="header">
+      <h1>WELCOME, <span class="user-name">USUARIO</span></h1>
+      <div class="header-controls">
+        <div class="search-bar">
+          <div class="search-group">
+            <svg viewBox="0 0 24 24" class="icon-search">
+              <g>
+                <path d="M21.53 20.47l-3.66-3.66C19.195 15.24..."/>
+              </g>
+            </svg>
+            <input id="searchInput" class="input-search" type="text" placeholder="Search..." />
+          </div>
+        </div>
+        <div class="profile-pic">
+          <img src="img/icon.png" alt="foto" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Contenedor general -->
+    <div class="dashboard-container">
+      <!-- Sidebar de navegación -->
+      <div class="sidebar-panel">
+        <h1>Dashboard</h1>
+        <div class="nav-links">
+          <a href="#">Home</a>
+          <a href="https://mail.google.com/mail">Gmail</a>
+          <a href="#">My Tasks</a>
+          <a href="#">Statistics</a>
+          <a href="#">Documents</a>
+        </div>
+        <div class="integration-panel">
+          <strong>Integrations</strong>
+          <a href="#">Docker</a>
+          <a href="https://app.hackthebox.com/home">HacktheBox</a>
+          <a href="#">Add new plugin</a>
+        </div>
+        <div class="integration-panel duolingo-link">
+          <a href="https://www.duolingo.com/learn">duolingo</a>
+        </div>
+      </div>
+
+      <!-- Contenido principal -->
+      <div class="main-content">
+        <!-- Enlaces rápidos -->
+        <div class="quick-links box">
+          <div class="icon-grid">
+            <div class="icon-box">
+              <a href="#"><img src="img/harward.webp" alt="harvard" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="https://www.youtube.com"><img src="img/youtube.png" alt="youtube" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="https://cuevana.biz/"><img src="img/cuevana.png" alt="cuevana" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="https://www.facebook.com"><img src="img/facebook.png" alt="facebook" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="https://www.instagram.com"><img src="img/instagram.png" alt="instagram" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="#"><img src="img/youtube.png" alt="youtube" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="https://github.com"><img src="img/github.webp" alt="github" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="#"><img src="img/youtube.png" alt="i" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="#"><img src="img/pinterest.png" alt="i" /></a>
+            </div>
+            <div class="icon-box">
+              <a href="https://es.pinterest.com/"><img src="img/pinterest.png" alt="pinterest" /></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reloj y fecha -->
+        <div class="clock-box box">
+          <div class="clock-container">
+            <h1 id="clock">00:00:00</h1>
+            <p id="date">Cargando fecha...</p>
+          </div>
+        </div>
+
+        <!-- Consola decorativa estilo terminal -->
+        <div class="terminal-box box">
+          <div class="terminal-container">
+            <div class="terminal-toolbar">
+              <div class="terminal-buttons">
+                <button class="btn btn-red"></button>
+                <button class="btn btn-yellow"></button>
+                <button class="btn btn-green"></button>
+              </div>
+              <p class="terminal-user">root@root: #</p>
+              <div class="terminal-add-tab">+</div>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-prompt">
+                <span class="terminal-user-text">root@root:</span>
+                <span class="terminal-location">~</span>
+                <span class="terminal-symbol">#</span>
+                <span class="terminal-cursor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cotización de criptomonedas -->
+        <div class="crypto-box box">
+          <div class="crypto-widget">
+            <div class="crypto-item">
+              <div class="crypto-icon bitcoin"><img src="img/bitcoin.jpg" alt="Bitcoin"></div>
+              <div>Bitcoin</div>
+              <div><span id="btc" class="crypto-value">Cargando...</span></div>
+            </div>
+            <div class="crypto-item">
+              <div class="crypto-icon eth"><img src="img/eth.jpg" alt="Ethereum"></div>
+              <div>Ethereum</div>
+              <div><span id="eth" class="crypto-value">Cargando...</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calendario mensual -->
+        <div class="calendar-box box">
+          <div class="calendar-header">
+            <button id="prev">←</button>
+            <div id="monthYear"></div>
+            <button id="next">→</button>
+          </div>
+          <div class="calendar-days">
+            <div>Dom</div><div>Lun</div><div>Mar</div><div>Mié</div>
+            <div>Jue</div><div>Vie</div><div>Sáb</div>
+          </div>
+          <div id="calendar" class="calendar-grid"></div>
+        </div>
+
+        <!-- Sección reservada -->
+        <div class="empty-box box"></div>
+        <div class="add-task-box box"></div>
+
+        <!-- Películas aleatorias desde TMDb -->
+        <div class="movies-box">
+          <div class="box">
+            <div class="movie-card" id="popularMovie">
+              <div class="movie-title" id="popularTitle">Cargando popular...</div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="movie-card" id="topRatedMovie">
+              <div class="movie-title" id="topRatedTitle">Cargando puntuación...</div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="movie-card" id="nowPlayingMovie">
+              <div class="movie-title" id="nowPlayingTitle">Cargando cartelera...</div>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- fin main-content -->
+    </div> <!-- fin dashboard-container -->
+
+    <script src="script.js"></script>
+  </body>
+</html>

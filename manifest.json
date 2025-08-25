@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "dashboard",
+  "version": "1.0",
+  "description": "Reemplaza la página de nueva pestaña por una personalizada.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [],
+  "action": {
+    "default_icon": {
+      "128": "img/iicon.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "Abrir menú"
+  },
+  "icons": {
+    "128": "img/iicon.png"
+  }
+}
+
