@@ -14,7 +14,7 @@ A dark-mode personal dashboard built with pure HTML, CSS, and JavaScript. Design
 
 ## 🖼️ Preview
 
-![Dashboard Screenshot](screenshot.png) 
+![Dashboard Screenshot](img/screenshot.png) 
 
 ## ⚙️ Tech Stack
 

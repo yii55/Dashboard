@@ -14,7 +14,7 @@ Dashboard en modo oscuro desarrollado con HTML, CSS y JavaScript puro. Pensado c
 
 ## 🖼️ Vista previa
 
-![Captura del Dashboard](screenshot.png) 
+![Captura del Dashboard](img/screenshot.png) 
 
 ## ⚙️ Tecnologías utilizadas
 
