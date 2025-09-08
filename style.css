@@ -3,7 +3,10 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: "Segoe UI", sans-serif;
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
 }
 
 :root {
@@ -12,7 +15,8 @@
 }
 
 body {
-  background-image: url("img/cozy cat.jpeg");
+  background-color: rgba(145, 145, 145, 0.877);
+  background-image: url(img/84e3fa2774bc65c0c4c1d0b45bdad652.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   color: #fff;
@@ -51,7 +55,7 @@ body {
   --move4: inset(45% 0 40% 0);
   --move5: inset(45% 0 6% 0);
   --move6: inset(14% 0 61% 0);
-  content: "USUARIO"; /*cambiar el nombre aquí y en el html*/
+  content: "USER";
   position: absolute;
   top: 0;
   left: 0;
@@ -144,7 +148,6 @@ body {
 }
 
 .input-search {
-  font-family: "Montserrat", sans-serif;
   width: 250px;
   height: 25px;
   padding-left: 2.5rem;
@@ -188,8 +191,8 @@ body {
 .dashboard-container {
   background-color: var(--first-color);
   backdrop-filter: blur(5px);
-  height: 85%;
   width: 70%;
+  height: 85%;
   display: grid;
   grid-template-columns: 240px 1fr;
   grid-template-rows: 1fr;
@@ -205,11 +208,13 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  border-radius: 15px;
 }
 
-.sidebar-panel h1 {
-  font-size: 24px;
+.sidebar-panel h2 {
+  font-size: 20px;
   margin-bottom: 10px;
+  margin-top: 10px;
 }
 
 .nav-links,
@@ -225,17 +230,33 @@ body {
   color: #ccc;
   padding: 8px 12px;
   border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
 }
 
 .nav-links a:hover,
 .integration-panel a:hover {
-  background: #333;
+  background: var(--second-color);
+}
+
+.duolingo-link {
+  margin: 10px 0px 10px 0px;
 }
 
 .duolingo-link a:hover {
   background-color: #00ca4e;
   color: #000;
   font-weight: bold;
+}
+a:hover span .duo {
+  color: #000;
+}
+
+.log img {
+  width: 20px;
+  color: white;
 }
 
 /* ========== CONTENIDO PRINCIPAL ========== */
@@ -277,7 +298,7 @@ body {
   flex-wrap: wrap;
   width: 80px;
   height: 80px;
-  background-color: #2a2a2a;
+  background-color: var(--second-color);
   border-radius: 8px;
   display: flex;
   justify-content: center;
@@ -298,7 +319,6 @@ body {
 /* ========== RELOJ ========== */
 .clock-box {
   color: #ffffff;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -464,11 +484,41 @@ body {
 /* ========== CRIPTOMONEDAS ========== */
 .crypto-box {
   grid-column: span 1;
+  background-color: var(--first-color);
+  overflow: hidden;
+}
+.title-crypto {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+.di {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+.di img {
+  background: linear-gradient(to top left, #ff66cc, #800080);
+  border-radius: 6px;
+}
+.title-crypto .live {
+  background-color: var(--second-color);
+  padding: 2px 5px 2px 5px;
+  border-radius: 10px;
+}
+.title-crypto .live p {
+  color: #1eff8e;
+}
+.title-crypto .live p img {
+  height: 12px;
+  width: 12px;
+  margin: 0;
+  padding: 0;
 }
 
 .crypto-widget {
-  width: 100%;
-  height: 100%;
   text-align: center;
   display: flex;
   flex-direction: row;
@@ -478,29 +528,39 @@ body {
 .bitcoin,
 .eth {
   overflow: hidden;
-  width: 50px;
-  height: 50px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
 }
 
+.crypto-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .bitcoin img {
-  width: 74px;
+  width: 32px;
   height: auto;
-  transform: translate(-12px, -12px);
+  transform: translate(0px, 1px);
 }
 .eth img {
-  width: 60px;
+  width: 25px;
   height: auto;
-  transform: translate(-5px, -5px);
+  transform: translate(1px, 1px);
 }
 
 .crypto-item {
+  min-width: 130px;
   display: flex;
   font-size: 1.1rem;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  row-gap: 10px;
+  padding: 10px;
+  background: var(--second-color);
+  border-radius: 10px;
+  gap: 5px;
 }
 
 .crypto-item span {
@@ -508,14 +568,140 @@ body {
   transition: color 0.3s ease;
 }
 
+.money {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+/* Colores del precio */
 .up {
-  color: #22c55e;
+  color: #1eff8e; /* verde */
 }
+
 .down {
-  color: #ef4444;
+  color: #ff3b3b; /* rojo */
 }
-.crypto-value {
-  color: #e2e8f0;
+
+.same {
+  color: #ffffffe9; /* blanco o gris claro */
+}
+
+/* Color específico del símbolo $ */
+.dolar {
+  color: #1eff8e; /* verde */
+  font-weight: bold;
+}
+
+/* ========== Chat IA ========== */
+.chat-box {
+  grid-column: span 1;
+  grid-row: span 2;
+}
+
+.chat-container {
+  width: 100%;
+  height: 100%;
+  background: var(--first-color);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  padding: 10px;
+  height: 90%;
+  overflow-y: auto;
+  border-bottom: 1px solid #333;
+}
+
+.message {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #333;
+  border-radius: 5px;
+  max-width: 80%;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+}
+.text {
+  width: 100%;
+  height: 60px;
+  max-height: 100px;
+  padding: 5px;
+  box-shadow: 0 0 0 1.5px #2b2c37, 0 0 25px -17px #000;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(
+    to bottom right,
+    #464646,
+    #2b2b2b,
+    #292929,
+    #1f1f1f,
+    #161616e8
+  );
+  align-items: flex-end;
+  color: #ffffff;
+  cursor: text;
+  text-align: right;
+}
+
+.input-area .text textarea {
+  background: none;
+  width: 100%;
+  border: none;
+  font-size: 14px;
+  color: #e2e2e2;
+  resize: none;
+  overflow-y: auto;
+}
+.input-area .text textarea:focus {
+  outline: none;
+  border: none;
+  color: #e2e2e2;
+}
+
+.input-area button {
+  border-radius: 7px;
+  background-color: var(--first-color);
+  border: none;
+  padding: 3px 3px 3px 5px;
+  margin-bottom: 3px;
+}
+.input-area button img {
+  height: 20px;
+  margin: 0px;
+  rotate: -30deg;
+}
+.input-area button:hover {
+  background-color: #000;
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 10px;
+}
+.user-message {
+  justify-content: flex-end;
+}
+.bot-message img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+.message-bubble {
+  background-color: #333;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 16px;
+  max-width: 70%;
+}
+.user-message .message-bubble {
+  background-color: #4a90e2;
 }
 
 /* ========== CALENDARIO ========== */
@@ -524,9 +710,61 @@ body {
   grid-row: span 2;
 }
 
-.add-task-box {
-  grid-column: span 1;
-  position: relative;
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.calendar-header button {
+  background: var(--second-color);
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.calendar-header button:hover {
+  background: rgba(27, 27, 27, 0.671);
+}
+
+#monthYear {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.calendar-grid div {
+  background: var(--second-color);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.calendar-grid .today {
+  background: #1b2fa12f;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.today:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 0px 5px #1b2fa150;
 }
 
 /* ========== PELICULAS ========== */
@@ -575,63 +813,6 @@ body {
   z-index: 2;
 }
 
-.calendar-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 10px;
-}
-
-.calendar-header button {
-  background: #292929cb;
-  border: none;
-  color: white;
-  padding: 6px 12px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.calendar-header button:hover {
-  background: #292929b0;
-}
-
-#monthYear {
-  font-size: 1.4rem;
-  font-weight: bold;
-}
-
-.calendar-days {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  text-align: center;
-  font-weight: bold;
-  margin-bottom: 5px;
-}
-
-.calendar-grid {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 6px;
-}
-
-.calendar-grid div {
-  background: #2b2b2b75;
-  padding: 10px;
-  border-radius: 8px;
-  text-align: center;
-}
-
-.calendar-grid .today {
-  background: #1b2fa1c4;
-  font-weight: bold;
-  transition: transform 0.3s;
-}
-
-.today:hover {
-  transform: scale(1.05);
-  box-shadow: 0px 0px 5px #1b2fa150;
-}
-
 /* Para pantallas pequeñas, menos de 1000px */
 @media (max-width: 1000px) {
   body {
@@ -647,13 +828,44 @@ body {
   .dashboard-container {
     width: 90%;
     gap: 0;
+    background-color: var(--first-color);
+    backdrop-filter: blur(5px);
+    height: 85%;
+    display: grid;
+    grid-template-columns: 10% 1fr;
+    padding: 20px;
+    border-radius: 20px;
   }
   .sidebar-panel {
-    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 20%;
     margin: 0px;
+    gap: 20px;
+  }
+  .sidebar-panel .link-text {
+    display: none;
   }
   .main-content {
     width: 100%;
     margin: 0px;
+    gap: 0;
+  }
+
+  .quick-links {
+    grid-column: span 2;
+    grid-row: span 1;
+    padding: 25px;
+    border-radius: 12px;
+  }
+  .icon-box {
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+  }
+  .icon-box img {
+    height: 40px;
+    width: 40px;
   }
 }

@@ -5,20 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dashboard</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <!-- Cabecera: Bienvenida y barra de búsqueda -->
     <div class="header">
-      <h1>WELCOME, <span class="user-name">USUARIO</span></h1>
+      <h1>WELCOME, <span class="user-name">USER</span></h1>
       <div class="header-controls">
         <div class="search-bar">
           <div class="search-group">
             <svg viewBox="0 0 24 24" class="icon-search">
               <g>
-                <path d="M21.53 20.47l-3.66-3.66C19.195 15.24..."/>
+                <path d="M21.53 20.47l-3.66-3.66C19.195 15.24..." />
               </g>
             </svg>
-            <input id="searchInput" class="input-search" type="text" placeholder="Search..." />
+            <input
+              id="searchInput"
+              class="input-search"
+              type="text"
+              placeholder="Search..."
+            />
           </div>
         </div>
         <div class="profile-pic">
@@ -31,22 +42,64 @@
     <div class="dashboard-container">
       <!-- Sidebar de navegación -->
       <div class="sidebar-panel">
-        <h1>Dashboard</h1>
         <div class="nav-links">
-          <a href="#">Home</a>
-          <a href="https://mail.google.com/mail">Gmail</a>
-          <a href="#">My Tasks</a>
-          <a href="#">Statistics</a>
-          <a href="#">Documents</a>
+          <h2><span class="link-text">Dashboard</span></h2>
+          <a href="#"
+            ><span class="log"><img src="img/icons/home.png" alt="" /></span
+            ><span class="link-text">Home</span></a
+          >
+          <a href="https://mail.google.com/mail/u/0/#inbox"
+            ><span class="log"><img src="img/icons/mail.png" alt="" /></span
+            ><span class="link-text">Gmail</span></a
+          >
+          <a href="https://www.canva.com/"
+            ><span class="log"><img src="img/icons/canva.png" alt="" /></span
+            ><span class="link-text">canva</span></a
+          >
+          <a href="#"
+            ><span class="log"><img src="img/icons/home.png" alt="" /></span
+            ><span class="link-text">proximamente</span></a
+          >
+          <a href="#"
+            ><span class="log"><img src="img/icons/home.png" alt="" /></span
+            ><span class="link-text">finalizado</span></a
+          >
+
+          <div class="integration-panel">
+            <h2><span class="link-text">Laboratorios</span></h2>
+            <a href="https://dockerlabs.es/"
+              ><span class="log"><img src="img/icons/whale.png" alt="" /></span
+              ><span class="link-text">DockerLabs</span></a
+            >
+            <a href="https://app.hackthebox.com/home"
+              ><span class="log"><img src="img/icons/box.png" alt="" /></span
+              ><span class="link-text">HackTheBox</span></a
+            >
+            <a href="https://hackmyvm.eu/dashboard/"
+              ><span class="log"><img src="img/icons/hack.png" alt="" /></span
+              ><span class="link-text">HackMyVM</span></a
+            >
+          </div>
+          <div class="integration-panel duolingo-link">
+            <a href="https://www.duolingo.com/learn"
+              ><span class="log"
+                ><img src="img/icons/owl.png" class="duo" /></span
+              ><span class="link-text">Duolingo</span></a
+            >
+          </div>
         </div>
         <div class="integration-panel">
-          <strong>Integrations</strong>
-          <a href="#">Docker</a>
-          <a href="https://app.hackthebox.com/home">HacktheBox</a>
-          <a href="#">Add new plugin</a>
-        </div>
-        <div class="integration-panel duolingo-link">
-          <a href="https://www.duolingo.com/learn">duolingo</a>
+          <a href="#" id="bgLink">
+            <span class="log"><img src="img/icons/settings.png" /></span>
+            <span class="link-text">Ajustes</span>
+          </a>
+
+          <input
+            type="file"
+            id="bgInput"
+            accept="image/*"
+            style="display: none"
+          />
         </div>
       </div>
 
@@ -56,34 +109,54 @@
         <div class="quick-links box">
           <div class="icon-grid">
             <div class="icon-box">
-              <a href="#"><img src="img/harward.webp" alt="harvard" /></a>
+              <a href="#"
+                ><img src="img/voz.png" alt="unahur"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="https://www.youtube.com"><img src="img/youtube.png" alt="youtube" /></a>
+              <a href="https://www.youtube.com"
+                ><img src="img/youtube.png" alt="youtube"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="https://cuevana.biz/"><img src="img/cuevana.png" alt="cuevana" /></a>
+              <a href="https://cuevana.biz/"
+                ><img src="img/cuevana.png" alt="cuevana"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="https://www.facebook.com"><img src="img/facebook.png" alt="facebook" /></a>
+              <a href="https://www.facebook.com/marketplace/?ref=app_tab"
+                ><img src="img/facebook.png" alt="facebook"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="https://www.instagram.com"><img src="img/instagram.png" alt="instagram" /></a>
+              <a href="https://www.instagram.com"
+                ><img src="img/instagram.png" alt="instagram"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="#"><img src="img/youtube.png" alt="youtube" /></a>
+              <a href="#"
+                ><img src="img/siuguarani.png" alt="guarani"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="https://github.com"><img src="img/github.webp" alt="github" /></a>
+              <a href="https://github.com"
+                ><img src="img/github.webp" alt="github"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="#"><img src="img/youtube.png" alt="i" /></a>
+              <a href="#"
+                ><img src="img/linkedin.png" alt="iol"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="#"><img src="img/pinterest.png" alt="i" /></a>
+              <a href="#"
+                ><img src="img/tik-tok.png" alt="bingx"
+              /></a>
             </div>
             <div class="icon-box">
-              <a href="https://es.pinterest.com/"><img src="img/pinterest.png" alt="pinterest" /></a>
+              <a href="https://es.pinterest.com/"
+                ><img src="img/pinterest.png" alt="pinterest"
+              /></a>
             </div>
           </div>
         </div>
@@ -96,6 +169,86 @@
           </div>
         </div>
 
+        <!-- Cotización de criptomonedas -->
+        <div class="crypto-box box">
+          <div class="title-crypto">
+            <div class="di">
+              <img src="img/trad.svg" alt="" />
+              <h3>Analytics</h3>
+            </div>
+            <div class="live">
+              <p><img src="/img/live.svg" alt="" /> Live</p>
+            </div>
+          </div>
+          <div class="crypto-widget">
+            <div class="crypto-item">
+              <div class="money">
+                <div class="crypto-icon bitcoin">
+                  <img src="img/bitcoin.jpg" alt="Bitcoin" />
+                </div>
+                <div>Bitcoin</div>
+              </div>
+
+              <div><span id="btc" class="crypto-value">Cargando...</span></div>
+            </div>
+            <div class="crypto-item">
+              <div class="money">
+                <div class="crypto-icon eth">
+                  <img src="img/eth.jpg" alt="Ethereum" />
+                </div>
+                <div>Ethereum</div>
+              </div>
+              <div><span id="eth" class="crypto-value">Cargando...</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- chat IA -->
+        <div class="chat-box box">
+          <div class="chat-container">
+            <div class="messages" id="messages">
+              <div class="message-row bot-message">
+                <a href="https://chatgpt.com/"
+                  ><img src="img/Chat.jpeg" class="bot-avatar" alt="Logo"
+                /></a>
+                <div class="message-bubble">
+                  Hola 👋 ¿En qué puedo ayudarte?
+                </div>
+              </div>
+            </div>
+            <div class="input-area">
+              <div class="text">
+                <textarea
+                  id="messageInput"
+                  placeholder="Escribí tu mensaje..."
+                  rows="1"
+                ></textarea>
+                <button onclick="sendMessage()">
+                  <img src="img/icons/arrow.png" alt="" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calendario mensual -->
+        <div class="calendar-box box">
+          <div class="calendar-header">
+            <button id="prev">←</button>
+            <div id="monthYear"></div>
+            <button id="next">→</button>
+          </div>
+          <div class="calendar-days">
+            <div>Dom</div>
+            <div>Lun</div>
+            <div>Mar</div>
+            <div>Mié</div>
+            <div>Jue</div>
+            <div>Vie</div>
+            <div>Sáb</div>
+          </div>
+          <div id="calendar" class="calendar-grid"></div>
+        </div>
         <!-- Consola decorativa estilo terminal -->
         <div class="terminal-box box">
           <div class="terminal-container">
@@ -119,61 +272,34 @@
           </div>
         </div>
 
-        <!-- Cotización de criptomonedas -->
-        <div class="crypto-box box">
-          <div class="crypto-widget">
-            <div class="crypto-item">
-              <div class="crypto-icon bitcoin"><img src="img/bitcoin.jpg" alt="Bitcoin"></div>
-              <div>Bitcoin</div>
-              <div><span id="btc" class="crypto-value">Cargando...</span></div>
-            </div>
-            <div class="crypto-item">
-              <div class="crypto-icon eth"><img src="img/eth.jpg" alt="Ethereum"></div>
-              <div>Ethereum</div>
-              <div><span id="eth" class="crypto-value">Cargando...</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Calendario mensual -->
-        <div class="calendar-box box">
-          <div class="calendar-header">
-            <button id="prev">←</button>
-            <div id="monthYear"></div>
-            <button id="next">→</button>
-          </div>
-          <div class="calendar-days">
-            <div>Dom</div><div>Lun</div><div>Mar</div><div>Mié</div>
-            <div>Jue</div><div>Vie</div><div>Sáb</div>
-          </div>
-          <div id="calendar" class="calendar-grid"></div>
-        </div>
-
-        <!-- Sección reservada -->
-        <div class="empty-box box"></div>
-        <div class="add-task-box box"></div>
-
         <!-- Películas aleatorias desde TMDb -->
         <div class="movies-box">
           <div class="box">
             <div class="movie-card" id="popularMovie">
-              <div class="movie-title" id="popularTitle">Cargando popular...</div>
+              <div class="movie-title" id="popularTitle">
+                Cargando popular...
+              </div>
             </div>
           </div>
           <div class="box">
             <div class="movie-card" id="topRatedMovie">
-              <div class="movie-title" id="topRatedTitle">Cargando puntuación...</div>
+              <div class="movie-title" id="topRatedTitle">
+                Cargando puntuación...
+              </div>
             </div>
           </div>
           <div class="box">
             <div class="movie-card" id="nowPlayingMovie">
-              <div class="movie-title" id="nowPlayingTitle">Cargando cartelera...</div>
+              <div class="movie-title" id="nowPlayingTitle">
+                Cargando cartelera...
+              </div>
             </div>
           </div>
         </div>
-
-      </div> <!-- fin main-content -->
-    </div> <!-- fin dashboard-container -->
+      </div>
+      <!-- fin main-content -->
+    </div>
+    <!-- fin dashboard-container -->
 
     <script src="script.js"></script>
   </body>

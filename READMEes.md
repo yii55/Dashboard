@@ -14,14 +14,17 @@ Dashboard en modo oscuro desarrollado con HTML, CSS y JavaScript puro. Pensado c
 
 ## 🖼️ Vista previa
 
-![Captura del Dashboard](screenshot.png) 
+![Captura del Dashboard](img/screenshot.png) 
 
 ## ⚙️ Tecnologías utilizadas
 
 - HTML5
-- CSS3 (modo oscuro, diseño responsivo)
+- CSS3 (modo oscuro)
 - JavaScript ES6
 - APIs públicas (TMDb, CoinGecko)
+
+-TMDb: https://www.themoviedb.org/
+-CoinGecko: https://www.coingecko.com/
 
 ## 🔐 Consideraciones
 

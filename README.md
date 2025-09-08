@@ -14,14 +14,17 @@ A dark-mode personal dashboard built with pure HTML, CSS, and JavaScript. Design
 
 ## 🖼️ Preview
 
-![Dashboard Screenshot](screenshot.png) 
+![Dashboard Screenshot](img/screenshot.png) 
 
 ## ⚙️ Tech Stack
 
 - HTML5  
-- CSS3 (dark theme, responsive layout)  
+- CSS3 (dark theme)  
 - JavaScript ES6  
 - Public APIs (TMDb, CoinGecko)  
+
+-TMDb: https://www.themoviedb.org/
+-CoinGecko: https://www.coingecko.com/
 
 ## 🔐 Security Note
 
